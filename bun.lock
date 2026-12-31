@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "opencode-cache-safe-time",
+      "name": "@windotsu/opencode-cache-safe-time",
       "dependencies": {
         "@opencode/plugin": "^2.7.0",
         "zod": "^4.6.7",

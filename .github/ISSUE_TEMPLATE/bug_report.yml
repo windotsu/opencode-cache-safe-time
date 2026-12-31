@@ -27,7 +27,7 @@ body:
     attributes:
       label: Environment
       description: OpenCode version, Bun/Node version, and plugin version. Run the commands below and paste the output.
-      placeholder: "OpenCode 2.7.0, Bun 1.5.0, opencode-cache-safe-time 1.0.0"
+      placeholder: "OpenCode 2.7.0, Bun 1.5.0, @windotsu/opencode-cache-safe-time 1.0.0"
     validations:
       required: true
   - type: textarea

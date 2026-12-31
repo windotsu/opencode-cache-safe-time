@@ -1,19 +1,7 @@
 {
-    "name": "opencode-cache-safe-time",
+    "name": "@windotsu/opencode-cache-safe-time",
     "version": "1.0.0",
     "description": "OpenCode 2.x plugin that strips volatile date lines from system prompts for stable prompt caching, and adds a get_current_datetime tool.",
-    "type": "module",
-    "packageManager": "bun@1.5.0",
-    "license": "MIT",
-    "author": "windotsu",
-    "homepage": "https://github.com/windotsu/opencode-cache-safe-time#readme",
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/windotsu/opencode-cache-safe-time.git"
-    },
-    "bugs": {
-        "url": "https://github.com/windotsu/opencode-cache-safe-time/issues"
-    },
     "keywords": [
         "opencode",
         "opencode-plugin",
@@ -22,9 +10,23 @@
         "time",
         "date"
     ],
-    "sideEffects": false,
+    "homepage": "https://github.com/windotsu/opencode-cache-safe-time#readme",
+    "bugs": {
+        "url": "https://github.com/windotsu/opencode-cache-safe-time/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/windotsu/opencode-cache-safe-time.git"
+    },
+    "license": "MIT",
+    "author": "windotsu",
+    "type": "module",
     "exports": {
         ".": "./src/index.ts"
+    },
+    "main": "./src/index.ts",
+    "directories": {
+        "test": "test"
     },
     "files": [
         "src",
@@ -33,10 +35,6 @@
         "CHANGELOG.md",
         "LICENSE"
     ],
-    "engines": {
-        "bun": ">=1.0.0",
-        "opencode": ">=2.0.0"
-    },
     "scripts": {
         "clean": "bun run test/scripts/clean.ts",
         "fmt": "bun fmt src test package.json tsconfig.json tsconfig.build.json README.md EXAMPLES.md CHANGELOG.md",
@@ -59,5 +57,11 @@
     "devDependencies": {
         "@types/bun": "latest",
         "typescript": "^5"
-    }
+    },
+    "engines": {
+        "bun": ">=1.0.0",
+        "opencode": ">=2.0.0"
+    },
+    "packageManager": "bun@1.5.0",
+    "sideEffects": false
 }

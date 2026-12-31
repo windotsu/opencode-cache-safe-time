@@ -8,7 +8,7 @@ instead of reading it. With the plugin, the date never changes, so the cache nev
 
 For example: at 5 sessions a day with 3 subagents, that's **150 cache busts a month** — **$11.72 of $75.00 a month** on a Mixed OpenCode Go Plan setup. (<span style="font-size: 0.75em">Assumes 33.3% of sessions still running past midnight.</span>)
 
-[![npm version](https://img.shields.io/npm/v/opencode-cache-safe-time.svg?color=cb3837 "npm version")](https://www.npmjs.com/package/opencode-cache-safe-time "npm package") [![npm downloads](https://img.shields.io/npm/dm/opencode-cache-safe-time.svg "npm downloads")](https://www.npmjs.com/package/opencode-cache-safe-time "npm package") [![CI](https://github.com/windotsu/opencode-cache-safe-time/actions/workflows/ci.yml/badge.svg "CI status")](https://github.com/windotsu/opencode-cache-safe-time/actions/workflows/ci.yml "CI workflow") [![OpenCode V2](https://img.shields.io/badge/OpenCode-v2-black.svg "OpenCode V2")](https://opencode.ai "OpenCode") [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg "License: MIT")](LICENSE "MIT license")
+[![npm version](https://img.shields.io/npm/v/%40windotsu%2Fopencode-cache-safe-time.svg?color=cb3837 "npm version")](https://www.npmjs.com/package/%40windotsu/opencode-cache-safe-time "npm package") [![npm downloads](https://img.shields.io/npm/dm/%40windotsu%2Fopencode-cache-safe-time.svg "npm downloads")](https://www.npmjs.com/package/%40windotsu/opencode-cache-safe-time "npm package") [![CI](https://github.com/windotsu/opencode-cache-safe-time/actions/workflows/ci.yml/badge.svg "CI status")](https://github.com/windotsu/opencode-cache-safe-time/actions/workflows/ci.yml "CI workflow") [![OpenCode V2](https://img.shields.io/badge/OpenCode-v2-black.svg "OpenCode V2")](https://opencode.ai "OpenCode") [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg "License: MIT")](LICENSE "MIT license")
 
 [Features](#features) · [How it works](#how-it-works) · [Install](#install) · [The tool](#the-get_current_datetime-tool) · [Help and contributing](#help-and-contributing) · [Compatibility](#compatibility) · [Examples](EXAMPLES.md) · [Changelog](CHANGELOG.md)
 
@@ -45,16 +45,16 @@ You need OpenCode V2. See [Compatibility](#compatibility) for the versions.
 
     ```json
     {
-        "plugins": ["opencode-cache-safe-time@latest"]
+        "plugins": ["@windotsu/opencode-cache-safe-time@latest"]
     }
     ```
 
 2. Restart OpenCode. On the first start, OpenCode downloads the plugin from npm.
 
 You do not need `npm install` or `bun add`. OpenCode keeps its own copy of the plugin. To download it before the
-first start, run `opencode plugin add opencode-cache-safe-time@latest`.
+first start, run `opencode plugin add @windotsu/opencode-cache-safe-time@latest`.
 
-`@latest` always fetches the newest release. Pin a version instead (for example `"opencode-cache-safe-time@1.0.0"`)
+`@latest` always fetches the newest release. Pin a version instead (for example `"@windotsu/opencode-cache-safe-time@1.0.0"`)
 if you want a fixed one.
 
 ### As a local plugin
@@ -69,7 +69,7 @@ bun install
 ### Update
 
 ```sh
-opencode plugin update opencode-cache-safe-time
+opencode plugin update @windotsu/opencode-cache-safe-time
 ```
 
 Then restart OpenCode. `opencode plugin list` shows the version in use.

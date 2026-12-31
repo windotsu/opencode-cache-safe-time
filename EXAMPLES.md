@@ -2,7 +2,7 @@
 
 # `get_current_datetime` examples
 
-Sample outputs from the [`opencode-cache-safe-time`](README.md) tool.
+Sample outputs from the [`@windotsu/opencode-cache-safe-time`](README.md) tool.
 
 </div>
 
