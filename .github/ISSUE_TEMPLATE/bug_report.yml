@@ -1,0 +1,63 @@
+name: Bug report
+description: Something is broken or not behaving as expected.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong? What did you expect to see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: Steps to reproduce the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened instead?
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OpenCode version, Bun/Node version, and plugin version. Run the commands below and paste the output.
+      placeholder: "OpenCode 2.7.0, Bun 1.5.0, opencode-cache-safe-time 1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions (commands)
+      description: Run these and paste the output. Optional, but it saves back-and-forth.
+      codeBlock: true
+      render: text
+      placeholder: |
+        node -e "
+          const { execSync } = require('child_process');
+          const out = (label, cmd) => label + ': ' + execSync(cmd).toString().trim().replace(/^opencode\s+|^v/, '');
+          const pluginRow = execSync('opencode plugin list').toString().split(/\r?\n/).find(l => l.includes('cache-safe-time')) || '';
+          const pluginDir = pluginRow.trim().split(/\s+/).slice(-1)[0] || '';
+          let pluginVersion = 'unknown';
+          try {
+            pluginVersion = require(pluginDir + '/package.json').version || 'unknown';
+          } catch {
+            // not a directory with a package.json (e.g. installed from npm)
+          }
+          console.log([
+            out('opencode', 'opencode --version'),
+            out('bun', 'bun --version'),
+            out('node', 'node --version'),
+            'plugin: cache-safe-time ' + pluginVersion,
+          ].join('\n'));
+        "
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Paste relevant log lines or attach screenshots. Remove API keys, tokens, and private paths first.

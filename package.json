@@ -1,0 +1,63 @@
+{
+    "name": "opencode-cache-safe-time",
+    "version": "1.0.0",
+    "description": "OpenCode 2.x plugin that strips volatile date lines from system prompts for stable prompt caching, and adds a get_current_datetime tool.",
+    "type": "module",
+    "packageManager": "bun@1.5.0",
+    "license": "MIT",
+    "author": "windotsu",
+    "homepage": "https://github.com/windotsu/opencode-cache-safe-time#readme",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/windotsu/opencode-cache-safe-time.git"
+    },
+    "bugs": {
+        "url": "https://github.com/windotsu/opencode-cache-safe-time/issues"
+    },
+    "keywords": [
+        "opencode",
+        "opencode-plugin",
+        "cache",
+        "prompt-cache",
+        "time",
+        "date"
+    ],
+    "sideEffects": false,
+    "exports": {
+        ".": "./src/index.ts"
+    },
+    "files": [
+        "src",
+        "README.md",
+        "EXAMPLES.md",
+        "CHANGELOG.md",
+        "LICENSE"
+    ],
+    "engines": {
+        "bun": ">=1.0.0",
+        "opencode": ">=2.0.0"
+    },
+    "scripts": {
+        "clean": "bun run test/scripts/clean.ts",
+        "fmt": "bun fmt src test package.json tsconfig.json tsconfig.build.json README.md EXAMPLES.md CHANGELOG.md",
+        "fmt:check": "bun fmt --check src test package.json tsconfig.json tsconfig.build.json README.md EXAMPLES.md CHANGELOG.md",
+        "typecheck": "bun check --no-script",
+        "typecheck:tsc": "tsc --noEmit",
+        "test": "bun test",
+        "build": "bun run test/scripts/build.ts",
+        "smoke": "bun run test/scripts/smoke.ts",
+        "check": "bun run clean && bun run fmt && bun run fmt:check && bun run typecheck && bun run typecheck:tsc && bun run build && bun test && bun run smoke",
+        "version:patch": "bun run test/scripts/version.ts patch",
+        "version:minor": "bun run test/scripts/version.ts minor",
+        "version:major": "bun run test/scripts/version.ts major",
+        "prepublishOnly": "bun run check"
+    },
+    "dependencies": {
+        "@opencode/plugin": "^2.7.0",
+        "zod": "^4.6.7"
+    },
+    "devDependencies": {
+        "@types/bun": "latest",
+        "typescript": "^5"
+    }
+}

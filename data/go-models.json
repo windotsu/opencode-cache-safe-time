@@ -1,0 +1,232 @@
+{
+  "fetched_at_utc": "2026-12-31T07:06:28Z",
+  "source": {
+    "monthly_limit_usd": "https://opencode.ai/console/go#limits",
+    "plan_prices": "https://opencode.ai/console/go#pricing",
+    "rates": "https://opencode.ai/console/go#pricing"
+  },
+  "plans": {
+    "go": { "price_per_month_usd": 10 },
+    "go_plus": { "price_per_month_usd": 40 }
+  },
+  "notes": [
+    "monthly_limit_usd is the per-model monthly API-dollar allowance; all Go models draw on shared 5-hour, weekly and monthly limits.",
+    "Mixed figures use a weighted average of the single-model percentages and bust dollars, divided by the weighted-average limit (e.g. 60/40 on Go: $11.72 of $75.00).",
+    "api_rates_per_1m_usd are per 1 million tokens (input, output, cache_read, cache_write). cache_write is null where the pricing table lists no separate fee; writes then bill at the input rate.",
+    "over_*_tokens and peak_hours tiers apply above the stated context size or during peak hours (Weekdays 01:00-04:00, 06:00-10:00 UTC).",
+    "Free cache_write (0) means writes are free; Free input/output/cache_read (0) means the model is free."
+  ],
+  "models": [
+    {
+      "model": "Kimi K3",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 98, "go_plus": 392 },
+      "api_rates_per_1m_usd": { "input": 3.00, "output": 15.00, "cache_read": 0.30, "cache_write": 3.00 }
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 142, "go_plus": 566 },
+      "api_rates_per_1m_usd": { "input": 4.00, "output": 20.00, "cache_read": 0.20, "cache_write": null }
+    },
+    {
+      "model": "Qwen3.8 Max",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 162, "go_plus": 647 },
+      "api_rates_per_1m_usd": { "input": 2.00, "output": 6.00, "cache_read": 0.25, "cache_write": 2.50 }
+    },
+    {
+      "model": "Grok 4.7",
+      "limited_regions": true,
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 169, "go_plus": 676 },
+      "api_rates_per_1m_usd": { "input": 2.00, "output": 6.00, "cache_read": 0.50, "cache_write": null },
+      "over_200k_tokens": { "input": 4.00, "output": 12.00, "cache_read": 1.00, "cache_write": null }
+    },
+    {
+      "model": "GLM-5.4",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 198, "go_plus": 792 },
+      "api_rates_per_1m_usd": { "input": 1.40, "output": 4.40, "cache_read": 0.26, "cache_write": null }
+    },
+    {
+      "model": "Step 5",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 426, "go_plus": 1700 },
+      "api_rates_per_1m_usd": { "input": 1.00, "output": 2.70, "cache_read": 0.10, "cache_write": null }
+    },
+    {
+      "model": "Qwen4 Max",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 463, "go_plus": 1850 },
+      "api_rates_per_1m_usd": { "input": 1.50, "output": 4.50, "cache_read": 0.075, "cache_write": 1.875 }
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "monthly_limit_usd": { "go": 60, "go_plus": 120 },
+      "est_requests_per_5hr": { "go": 588, "go_plus": 1180 },
+      "api_rates_per_1m_usd": { "input": 2.00, "output": 10.00, "cache_read": 0.20, "cache_write": 2.00 }
+    },
+    {
+      "model": "Hy4",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 677, "go_plus": 2710 },
+      "api_rates_per_1m_usd": { "input": 0.834, "output": 2.501, "cache_read": 0.042, "cache_write": null }
+    },
+    {
+      "model": "MiniMax M4",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 790, "go_plus": 3160 },
+      "api_rates_per_1m_usd": { "input": 0.80, "output": 3.10, "cache_read": 0.05, "cache_write": null }
+    },
+    {
+      "model": "DeepSeek V4 Pro",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 1040, "go_plus": 4180 },
+      "api_rates_per_1m_usd": { "input": 0.66, "output": 1.98, "cache_read": 0.022, "cache_write": null },
+      "peak_hours": { "input": 1.32, "output": 3.96, "cache_read": 0.044, "cache_write": null, "window": "Weekdays 01:00-04:00, 06:00-10:00 UTC" }
+    },
+    {
+      "model": "GPT-5.6 Luna",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 2050, "go_plus": 8200 },
+      "api_rates_per_1m_usd": { "input": 0.20, "output": 1.20, "cache_read": 0.02, "cache_write": 0.25 },
+      "over_272k_tokens": { "input": 0.40, "output": 1.80, "cache_read": 0.04, "cache_write": 0.50 }
+    },
+    {
+      "model": "GLM-5.3",
+      "monthly_limit_usd": { "go": 200, "go_plus": 400 },
+      "est_requests_per_5hr": { "go": 2640, "go_plus": 5280 },
+      "api_rates_per_1m_usd": { "input": 1.40, "output": 4.40, "cache_read": 0.26, "cache_write": null },
+      "discount_60_off": { "input": 0.56, "output": 1.76, "cache_read": 0.104 }
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 2650, "go_plus": 10600 },
+      "api_rates_per_1m_usd": { "input": 0.30, "output": 1.20, "cache_read": 0.006, "cache_write": 0.30 }
+    },
+    {
+      "model": "MiniMax-M3",
+      "monthly_limit_usd": { "go": 60, "go_plus": 180 },
+      "est_requests_per_5hr": { "go": 3210, "go_plus": 9620 },
+      "api_rates_per_1m_usd": { "input": 0.30, "output": 1.20, "cache_read": 0.06, "cache_write": null },
+      "over_512k_tokens": { "input": 0.60, "output": 2.40, "cache_read": 0.12, "cache_write": null }
+    },
+    {
+      "model": "MiMo-V2.6-Pro",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 3260, "go_plus": 13000 },
+      "api_rates_per_1m_usd": { "input": 0.435, "output": 0.87, "cache_read": 0.0036, "cache_write": null }
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 3850, "go_plus": 15400 },
+      "api_rates_per_1m_usd": { "input": 0.10, "output": 0.50, "cache_read": 0.01, "cache_write": 0.125 },
+      "over_100k_tokens": { "input": 0.50, "output": 2.50, "cache_read": 0.05, "cache_write": 0.625 }
+    },
+    {
+      "model": "MiniMax M3.1 Flash",
+      "monthly_limit_usd": { "go": 20, "go_plus": 80 },
+      "est_requests_per_5hr": { "go": 3880, "go_plus": 15500 },
+      "api_rates_per_1m_usd": { "input": 0.15, "output": 0.60, "cache_read": 0.015, "cache_write": null }
+    },
+    {
+      "model": "GPT-6 Luna",
+      "limited_regions": true,
+      "monthly_limit_usd": { "go": 15, "go_plus": 60 },
+      "est_requests_per_5hr": { "go": 4230, "go_plus": 16900 },
+      "api_rates_per_1m_usd": { "input": 0.10, "output": 0.50, "cache_read": 0.01, "cache_write": 0.125 },
+      "over_272k_tokens": { "input": 0.20, "output": 0.75, "cache_read": 0.02, "cache_write": 0.25 }
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214 Fast",
+      "monthly_limit_usd": { "go": 20, "go_plus": 80 },
+      "est_requests_per_5hr": { "go": 4300, "go_plus": 17200 },
+      "api_rates_per_1m_usd": { "input": 0.30, "output": 1.20, "cache_read": 0.006, "cache_write": null },
+      "peak_hours": { "input": 0.60, "output": 2.40, "cache_read": 0.012, "cache_write": null, "window": "Weekdays 01:00-04:00, 06:00-10:00 UTC" }
+    },
+    {
+      "model": "Qwen3.7 Plus",
+      "monthly_limit_usd": { "go": 60, "go_plus": 180 },
+      "est_requests_per_5hr": { "go": 4310, "go_plus": 12900 },
+      "api_rates_per_1m_usd": { "input": 0.40, "output": 1.60, "cache_read": 0.04, "cache_write": 0.50 },
+      "over_256k_tokens": { "input": 1.20, "output": 4.80, "cache_read": 0.12, "cache_write": 1.50 }
+    },
+    {
+      "model": "Qwen3.8 Flash",
+      "monthly_limit_usd": { "go": 30, "go_plus": 90 },
+      "est_requests_per_5hr": { "go": 5400, "go_plus": 16200 },
+      "api_rates_per_1m_usd": { "input": 0.15, "output": 0.47, "cache_read": 0.016, "cache_write": 0.20 }
+    },
+    {
+      "model": "GLM-5.3-Flash",
+      "monthly_limit_usd": { "go": 60, "go_plus": 180 },
+      "est_requests_per_5hr": { "go": 6320, "go_plus": 18900 },
+      "api_rates_per_1m_usd": { "input": 0.15, "output": 0.50, "cache_read": 0.03, "cache_write": null }
+    },
+    {
+      "model": "LongCat-2.5",
+      "monthly_limit_usd": { "go": 60, "go_plus": 240 },
+      "est_requests_per_5hr": { "go": 11400, "go_plus": 45700 },
+      "api_rates_per_1m_usd": { "input": 0.30, "output": 1.20, "cache_read": 0.006, "cache_write": 0 }
+    },
+    {
+      "model": "SubQ Savant 1.4",
+      "limited_regions": true,
+      "monthly_limit_usd": { "go": 60, "go_plus": 240 },
+      "est_requests_per_5hr": { "go": 14000, "go_plus": 56100 },
+      "api_rates_per_1m_usd": { "input": 0.10, "output": 0.50, "cache_read": 0.01, "cache_write": null }
+    },
+    {
+      "model": "SubQ Savant 1.5",
+      "limited_regions": true,
+      "monthly_limit_usd": { "go": 60, "go_plus": 240 },
+      "est_requests_per_5hr": { "go": 14000, "go_plus": 56100 },
+      "api_rates_per_1m_usd": { "input": 0.10, "output": 0.50, "cache_read": 0.01, "cache_write": null }
+    },
+    {
+      "model": "MiMo-V2.6-Flash",
+      "monthly_limit_usd": { "go": 60, "go_plus": 120 },
+      "est_requests_per_5hr": { "go": 30100, "go_plus": 60200 },
+      "api_rates_per_1m_usd": { "input": 0.14, "output": 0.28, "cache_read": 0.0028, "cache_write": null }
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "limited_regions": true,
+      "monthly_limit_usd": { "go": 60, "go_plus": 240 },
+      "est_requests_per_5hr": { "go": 41200, "go_plus": 165000 },
+      "api_rates_per_1m_usd": { "input": 0.07, "output": 0.35, "cache_read": 0.002, "cache_write": null }
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214",
+      "monthly_limit_usd": { "go": 100, "go_plus": 200 },
+      "est_requests_per_5hr": { "go": 43300, "go_plus": 86700 },
+      "api_rates_per_1m_usd": { "input": 0.15, "output": 0.60, "cache_read": 0.003, "cache_write": null },
+      "peak_hours": { "input": 0.30, "output": 1.20, "cache_read": 0.006, "cache_write": null, "window": "Weekdays 01:00-04:00, 06:00-10:00 UTC" }
+    },
+    {
+      "model": "Hy4.1 flash",
+      "monthly_limit_usd": { "go": 100, "go_plus": 200 },
+      "est_requests_per_5hr": { "go": 60700, "go_plus": 121000 },
+      "api_rates_per_1m_usd": { "input": 0.07, "output": 0.281, "cache_read": 0.003, "cache_write": null }
+    },
+    {
+      "model": "Beam Contributor",
+      "limited_regions": true,
+      "limited_time": true,
+      "monthly_limit_usd": { "go": null, "go_plus": null },
+      "est_requests_per_5hr": { "go": null, "go_plus": null },
+      "api_rates_per_1m_usd": { "input": 0, "output": 0, "cache_read": 0, "cache_write": null }
+    },
+    {
+      "model": "Iceman Contributor",
+      "limited_regions": true,
+      "limited_time": true,
+      "monthly_limit_usd": { "go": null, "go_plus": null },
+      "est_requests_per_5hr": { "go": null, "go_plus": null },
+      "api_rates_per_1m_usd": { "input": 0, "output": 0, "cache_read": 0, "cache_write": null }
+    }
+  ]
+}
